@@ -1,0 +1,12 @@
+Integrate Claude Code With GitHub Actions
+1) Create a folder called ".github" inside your project.
+2) Then inside that ".github" folder create another folder called "workflows"
+3) Then inside the "workflows" folder create a yaml file called "claude_code_review.yaml"
+4) Now go to your personal GitHub repository where this Project is already updated with latest code changes and there click on "settings" button
+5) After you click on "settings" it will open settings panel and there after scrolling down you will see the option called "Secrets and variables"
+6) Inside this "Secrets and variables" option dropdown click on the "Actions" button
+7) After clicking on the "Actions" button it will navigate us to the "Actions secrets and variables"
+8) Inside the "Actions secrets and variables" we have to click on "New repository secret" which is present under the "Repository secrets" section
+9) And this "New repository secret" is nothing but our "ANTHROPIC_API_KEY" which we have to pass in our "claude_code_review.yaml" which we have to configure with GitHub
+10) To generate the "ANTHROPIC_API_KEY" login to the website : "https://platform.claude.com/" and from here you have to purchase an API Key from Anthropic. 
+11) 
