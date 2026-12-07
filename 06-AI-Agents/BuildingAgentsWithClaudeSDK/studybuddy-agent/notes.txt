@@ -1,0 +1,42 @@
+BIOLOGY 101 — CELL STRUCTURE & FUNCTION
+========================================
+
+1. THE CELL MEMBRANE
+The cell membrane (also called the plasma membrane) is a thin, flexible barrier
+that surrounds every cell. It is made up of a phospholipid bilayer with embedded
+proteins. The membrane controls what enters and exits the cell through a process
+called selective permeability. Small, nonpolar molecules like oxygen and carbon
+dioxide pass through easily, while larger molecules need transport proteins.
+
+2. THE NUCLEUS
+The nucleus is the control center of the cell. It contains DNA (deoxyribonucleic
+acid), which carries the genetic instructions for making proteins. The nucleus is
+surrounded by a double membrane called the nuclear envelope, which has nuclear
+pores that allow mRNA to travel to the cytoplasm. Inside the nucleus, you will
+find the nucleolus, which produces ribosomal RNA (rRNA).
+
+3. MITOCHONDRIA — THE POWERHOUSE
+Mitochondria are double-membrane organelles responsible for producing ATP
+(adenosine triphosphate) through cellular respiration. The inner membrane is
+folded into structures called cristae, which increase surface area for the
+electron transport chain. Mitochondria have their own DNA, supporting the
+endosymbiotic theory that they were once free-living bacteria.
+
+4. ENDOPLASMIC RETICULUM (ER)
+The rough ER is studded with ribosomes and is responsible for protein synthesis
+and modification. The smooth ER lacks ribosomes and is involved in lipid
+synthesis, detoxification, and calcium storage. Both types of ER form an
+interconnected network of membranes throughout the cytoplasm.
+
+5. THE GOLGI APPARATUS
+The Golgi apparatus (or Golgi body) receives proteins from the rough ER,
+modifies them (adding sugar chains, folding, sorting), and packages them into
+vesicles for transport to their final destination — either inside the cell,
+on the cell surface, or outside the cell via exocytosis.
+
+KEY TERMS TO REMEMBER:
+- Phospholipid bilayer: two layers of fat molecules forming the membrane
+- ATP: the energy currency of the cell
+- Cristae: inner folds of mitochondria
+- Endosymbiotic theory: mitochondria originated from ancient bacteria
+- Exocytosis: process of vesicles releasing contents outside the cell

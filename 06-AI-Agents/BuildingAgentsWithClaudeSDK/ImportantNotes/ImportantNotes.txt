@@ -1,0 +1,4 @@
+Building an AI Agent with Claude SDK
+1) To install Claude SDK use command : pip install claude-agent-sdk 
+2) You can also use uv command : uv pip install claude-agent-sdk 
+3) Important note: There are some cyclic dependency requirements for claude-agent-sdk which are dependent on python version
